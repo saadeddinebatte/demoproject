@@ -1,0 +1,2 @@
+Chapitre 1 : Un nouveau projet commence
+Chapitre 2 : Nous ajoutons notre première fonctionnalité
